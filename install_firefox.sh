@@ -139,11 +139,3 @@ ln -sfv /usr/lib/firefox/browser/chrome/icons/default/default128.png /usr/share/
 
 echo "Instalação do Firefox ${FF_VERSION} concluída com sucesso!"
 ```
-
-### Como usar no Higuitux após subir no GitHub
-1. Salve o conteúdo acima como `install-firefox.sh` no seu diretório público de assets no GitHub.
-2. No Higuitux, baixe e execute:
-   ```bash
-   wget -O install-firefox.sh "<URL_RAW_DO_SEU_SCRIPT_NO_GITHUB>" &&
-   chmod +x install-firefox.sh &&
-   ./install-firefox.sh
