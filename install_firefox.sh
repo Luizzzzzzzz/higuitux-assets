@@ -55,7 +55,7 @@ ac_add_options --with-google-location-service-api-keyfile=$PWD/google-key
 #ac_add_options --enable-libproxy
 
 # Descomente se NÃO tiver PulseAudio e quiser usar ALSA diretamente:
-#ac_add_options --enable-audio-backends=alsa
+ac_add_options --enable-audio-backends=alsa
 
 # Comente as opções abaixo caso não tenha instalado as dependências recomendadas no sistema:
 ac_add_options --with-system-icu
@@ -71,8 +71,8 @@ ac_add_options --with-system-webp
 ac_add_options --enable-official-branding
 
 # Descomente se precisar de símbolos de debug:
-#ac_add_options --disable-strip
-#ac_add_options --disable-install-strip
+ac_add_options --disable-strip
+ac_add_options --disable-install-strip
 ac_add_options --disable-debug-symbols
 
 # Opções base recomendadas pelo BLFS 12.4:
