@@ -1,6 +1,6 @@
 cd /sources
 curl -fL -O "https://www.gnupg.org/ftp/gcrypt/gnupg/gnupg-2.4.8.tar.bz2"
-tar -xf gnupg-2.4.8.tar.bz2 &&
+tar -xf gnupg-2.4.8.tar.bz2
 cd gnupg-2.4.8
 
 mkdir build &&
